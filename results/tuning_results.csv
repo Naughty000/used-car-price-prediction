@@ -1,0 +1,4 @@
+Model,Baseline R2,Tuned R2,Baseline MAE,Tuned MAE,Tuned RMSE,CV R2 (tuned),CV R2 (baseline),Best Parameters,R2 Change
+Random Forest,0.8858,0.8848,73415.8001,73243.1129,142476.2296,0.9052,0.9053,"{'select_k': 'all', 'n_estimators': 200, 'min_samples_leaf': 1, 'max_features': 1.0, 'max_depth': 20}",-0.001
+Gradient Boosting,0.8949,0.9013,73445.1041,71638.5847,131871.9579,0.9078,0.9037,"{'select_k': 'all', 'subsample': 0.85, 'n_estimators': 200, 'min_samples_leaf': 5, 'max_depth': 5, 'learning_rate': 0.05}",0.0064
+XGBoost,0.9052,0.9065,69803.1328,70789.8203,128335.8713,0.9113,0.9072,"{'select_k': 'all', 'subsample': 0.85, 'n_estimators': 500, 'min_child_weight': 3, 'max_depth': 3, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",0.0013

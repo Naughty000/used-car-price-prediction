@@ -1,0 +1,17 @@
+{
+  "raw_rows": 8128,
+  "raw_cols": 13,
+  "duplicates_removed": 1202,
+  "rows_without_specs_removed": 208,
+  "rows_after_cleaning": 6718,
+  "missing_before": {
+    "mileage": 221,
+    "engine": 221,
+    "max_power": 215,
+    "torque": 222,
+    "seats": 221
+  },
+  "missing_after": 17,
+  "price_skew_before": 5.57,
+  "price_skew_after_log": -0.14
+}

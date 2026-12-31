@@ -1,0 +1,10 @@
+{
+  "model": "XGBoost",
+  "test_r2": 0.9065366387367249,
+  "test_mae": 70789.8203125,
+  "test_rmse": 128335.87133767395,
+  "cv_r2_mean": 0.905243742465973,
+  "cv_r2_std": 0.039911276408374316,
+  "within_20_percent": 73.88392857142857,
+  "best_parameters": "{'select_k': 'all', 'subsample': 0.85, 'n_estimators': 500, 'min_child_weight': 3, 'max_depth': 3, 'learning_rate': 0.1, 'colsample_bytree': 0.8}"
+}

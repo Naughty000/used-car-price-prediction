@@ -1,0 +1,16 @@
+,importance
+car_age,0.2335
+max_power,0.1141
+torque_nm,0.1007
+engine,0.0911
+transmission_Automatic,0.089
+transmission_Manual,0.0758
+brand_Toyota,0.0674
+brand_Tata,0.0516
+brand_Chevrolet,0.0245
+owner_rank,0.02
+brand_Mercedes-Benz,0.0155
+bhp_per_litre,0.011
+brand_Maruti,0.0106
+seats,0.0105
+brand_Fiat,0.0075
