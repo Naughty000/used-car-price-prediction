@@ -3,8 +3,8 @@
 This is my submission for Task 03 of the Devixo Solutions AI/ML Internship Program. I took a real used car dataset, prepared it, compared six models, tuned the best ones and saved the winner, to answer a simple question: what price should a used car sell for?
 
 Notebook: [src/used_car_price_prediction.ipynb](src/used_car_price_prediction.ipynb) (you can also [open it in Colab](https://colab.research.google.com/github/Naughty000/used-car-price-prediction/blob/main/src/used_car_price_prediction.ipynb))
-Report: [view online](report/Task_03_Report.pdf)
-Prediction app: [app/app.py](app/app.py) (Streamlit)
+Report: [view online](https://docs.google.com/viewer?url=https://github.com/Naughty000/used-car-price-prediction/raw/main/report/Task_03_Report.pdf) | [download PDF](https://github.com/Naughty000/used-car-price-prediction/raw/main/report/Task_03_Report.pdf)
+Live app: [used-car-price-prediction-by-arooj.streamlit.app](https://used-car-price-prediction-by-arooj.streamlit.app/) (code: [app/app.py](app/app.py))
 
 ## At a glance
 
@@ -163,13 +163,17 @@ The whole pipeline is saved as `models/best_model.joblib` and `models/best_model
 
 ## Prediction app
 
+Live app: [open it here](https://used-car-price-prediction-by-arooj.streamlit.app/). Free apps go to sleep when unused, so the first load can take a little while.
+
 The Streamlit app has three tabs: **Estimate a price**, **Model performance** and **How it works**.
 
-<img src="images/app_estimate.png" width="800"><br>Estimate a price (the example car is from the training data)
+<img src="images/app_estimate.png" width="800"><br>Estimate a price: the input form
+
+<img src="images/code_streamlit_app.png" width="800"><br>The result, with charts for year and kilometres
 
 <table>
 <tr>
-<td><img src="images/app_performance.png" width="440"><br>Model performance</td>
+<td><img src="images/app_model_performance.png" width="440"><br>Model performance</td>
 <td><img src="images/app_how_it_works.png" width="440"><br>How it works</td>
 </tr>
 </table>
@@ -179,7 +183,7 @@ The Streamlit app has three tabs: **Estimate a price**, **Model performance** an
 - Listings go up to model year 2020 and car age is counted from 2021, so prices today may be quite different.
 - The data is from one Indian marketplace and should not be used to price cars elsewhere.
 - Condition, accident history, colour and exact variant are not used.
-- Predictions do not always behave logically. For some cars the estimate rises at very high kilometres.
+- Predictions do not always behave logically. The estimate sometimes goes up when the kilometres increase.
 - Only exact duplicates were removed, so near-identical listings may remain.
 - One train/test split and a small hyperparameter search.
 
@@ -189,13 +193,13 @@ The Streamlit app has three tabs: **Estimate a price**, **Model performance** an
 - Use the model name or variant, not only the brand.
 - Keep similar listings together when splitting the data.
 - Add monotonic constraints so more kilometres cannot raise the price.
-- Run a larger search, add a prediction interval and deploy the app online.
+- Run a larger search, and add a prediction interval.
 
 ## Running it
 
 To use the notebook, open it in Colab with the link at the top and choose *Runtime, Run all*. Tuning is the slow step.
 
-To run the app on your own machine (the models were trained with Python 3.13):
+You can use the [live app](https://used-car-price-prediction-by-arooj.streamlit.app/) without installing anything. To run it on your own machine (the models were trained with Python 3.13):
 
 ```bash
 git clone https://github.com/Naughty000/used-car-price-prediction.git
