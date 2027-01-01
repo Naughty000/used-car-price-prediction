@@ -6,6 +6,10 @@ Notebook: [src/used_car_price_prediction.ipynb](src/used_car_price_prediction.ip
 Report: [view online](https://docs.google.com/viewer?url=https://github.com/Naughty000/used-car-price-prediction/raw/main/report/Task_03_Report.pdf) | [download PDF](https://github.com/Naughty000/used-car-price-prediction/raw/main/report/Task_03_Report.pdf)
 Live app: [used-car-price-prediction-by-arooj.streamlit.app](https://used-car-price-prediction-by-arooj.streamlit.app/) (code: [app/app.py](app/app.py))
 
+
+## Demo Vedio
+
+
 ## At a glance
 
 | | |
@@ -208,7 +212,6 @@ pip install -r app/requirements.txt xgboost-cpu==3.4.1
 streamlit run app/app.py
 ```
 
-It opens at http://localhost:8501.
 
 ## What is in the repository
 
