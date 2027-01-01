@@ -8,7 +8,7 @@ Live app: [used-car-price-prediction-by-arooj.streamlit.app](https://used-car-pr
 
 
 ## Demo Vedio
-
+https://github.com/user-attachments/assets/79767c82-4c04-435e-a88c-bdc9c4bd5ccb
 
 ## At a glance
 
